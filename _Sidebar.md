@@ -1,1 +1,1 @@
-[Readme](https://github.com/ChaosXu/nerv/README.md)
+[Readme](https://github.com/ChaosXu/nerv/blob/master/README.md)
